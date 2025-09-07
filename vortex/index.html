@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel & Guest Ürünler</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Giriş ekranı -->
+<div class="login-container active" id="login-container">
+  <h1>Panele Giriş</h1>
+  <input type="password" id="password" placeholder="Şifre"><br>
+  <button onclick="login()">Giriş Yap</button>
+  <button onclick="guest()">Guest Olarak Gir</button>
+</div>
+
+<!-- Admin panel -->
+<div class="panel" id="panel">
+  <h1>Admin Panel - Ürün Ekle</h1>
+  <input type="text" id="prodName" class="admin-input" placeholder="Ürün Adı">
+  <input type="text" id="prodImg" class="admin-input" placeholder="Ürün Görsel URL">
+  <input type="text" id="prodLink" class="admin-input" placeholder="Trendyol Linki"><br>
+  <button onclick="addProduct()">Ürünü Ekle</button>
+  <div class="output" id="output"></div>
+  <div class="products-container" id="adminProducts"></div>
+</div>
+
+<!-- Guest panel -->
+<div class="guest" id="guest">
+  <h1>Ürünler</h1>
+  <div class="products-container" id="guestProducts"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
